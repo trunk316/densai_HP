@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>電祭</title>
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <meta name="description" content="2022岐阜工業高等専門学校高専祭専門店電気情報工学科">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <link href="https://fonts.googleapis.com/css?family=Philosopher" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+   <div id="goldfish_scooping" class="big-big">
+         <header class="page-header wrapper">
+            <h1><img class="site-title" src="images/electric_engineering_title.png" alt="電気情報工学科" width="30%"></h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html#home">HOME</a></li>
+                    <li class="dropdown"><a href="index.html#about">ABOUT</a>
+                    <ul class="dropdown_lists">
+                            <li class="dropdown_list"><a href="AGV.html">自動倉庫「VAL」</a></li>
+                            <li class="dropdown_list"><a href="talking_AI.html">お話AIロボット</a></li>
+                            <li class="dropdown_list"><a href="shooting_garallery.html">射的</a></li>
+                            <li class="dropdown_list"><a href="goldfish_scooping.html">金魚すくい</a></li>
+                            <li class="dropdown_list"><a href="broad_jump.html">はばとびくん</a></li>
+                        </ul></li>
+                    <li><a href="index.html#access">ACCESS</a></li>
+                    <li><a href="index.html#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="page-title wrapper">
+            <img src="images/kingyosukui_title.png" alt="金魚すくい" width="50%">
+        </div>
+    </div>
+    
+    <div class="summary">
+        <p class="summary-title">作品の概要</p>
+        <p>
+        金魚すくいゲーム<br>
+　    ・スクリーンをタッチしてポイを操作し、ボタンを押して金魚をすくうゲーム。<br>
+　　    うまく金魚をすくうとポイントゲット、ミスをするとポイを失い、ポイが残り０になるとゲームオーバー。<br>
+　    ・Arduino UnoとI2C赤外線センサ（VL53L0X）、ゲーム側はUnityを使用。</p>
+    </div>
+    
+    <div class="discription">
+        <div class="container">
+             <div class="contents">
+                  <div class="contents-title">
+                      <p>ゲームの説明</p>
+                  </div>
+               <div class="Rdetail">
+                  <img src="images/kingyosukui_image4.jpeg" width="50%">
+                   <p>
+                   画面上に持ったポイを、手に持ったポイで動かし、泳ぐ魚に合わせてボタンを押すことでゲットできます。<br>魚をゲットすることでスコアが上がり、魚によってスコアが異なります。<br>うまくすくえないと、ポイの数が減り、5回ミスをするとゲームオーバーになります。</p>
+               </div>
+           </div>
+           <div class="contents">
+                  <div class="contents-title">
+                      <p>動作原理</p>
+                  </div>
+               <div class="Ldetail">
+                  <img src="images/kingyosukui_image5.jpeg" width="50%">
+                   <p><strong>step1.ポイの位置把握</strong><br>写真の距離センサを利用して、I2C通信で距離の情報を送信し、<br>Ardunioが受けとる。<br>
+　　　                ↓<br>
+　　              複数のセンサから受け取った距離の中から最小の値を採用し、<br>その値とセンサ番号をシリアル通信。<br><br>
+                 <strong>step2.映像へ反映</strong><br>
+                    シリアル通信を受け取り、その値をUnity上のポイオブジェクトの座標に変換する。
+                  </p>
+                </div>
+                 <div class="contents-title">
+                      <p>ゲームのアルゴリズム</p>
+                  </div>
+                  <div class="Rdetail">
+                   <img src="images/kingyosukui_image6.png" alt="unity" width="50%">
+                    <p><strong>[金魚の動き]</strong><br>
+                    ・金魚はBlenderで作成<br>
+                    ・動く方向は一体ごとにランダム決定<br>
+                    <strong>[金魚のゲット]</strong><br>
+                    ・ポイと金魚が重なった時にボタンを押すと、その魚の点数を加算し、オブジェクトを消去する。<br>
+                    ・何も重なってないときにボタンを押してしまうと、ポイントを減点し、ポイの数を一減らす。<br>
+                    <strong>[スコア管理]</strong><br>
+                    ・金魚の点数の加減算、現在のスコア取得と表示
+                </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="work-report">
+        <div class="right-article">
+            <p class="sub-title">作品の目的</p>
+            <p class="article">オープンキャンパスにて展示したオンライン水族館に「ゲーム性、ワクワク感」を追加し、コロナ禍で外出できず寂しい思いをした人、事情があってお祭りに参加出来ない人などが、誰でも気軽に、どこでも楽しめる作品にしたいという思いから製作を行いました。<br>そこで今回の電気情報工学科のテーマである「電祭」、お祭りにちなんで、金魚すくいを製作しました。</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の成果</p>
+            <p class="article">・ラズパイによって距離センサを制御<br>
+            ・I2C通信によって複数のセンサを同時に制御<br>
+            ・Unityによるゲーム画面上の魚の制御、魚と外部ボタンの連携、スコア計算と表示を実現<br>
+            ・blenderによる複数の魚の3Dモデル製作<br>
+            ・製作したモデルへのアニメーションの組み込み<br>
+            ・親しみやすく、遊びたいと思ってもらえるゲーム画面の製作<br>
+
+</p>
+        </div>
+        <div class="right-article">
+            <p class="sub-title">作品の工夫点</p>
+            <p class="article">「誰でも気軽に簡単に楽しく！！」<br>
+            ・ボタンによる単純な操作　→　すぐに遊べる<br>
+            ・省スペース　→　お家でもどこでも<br>
+            ・ワクワクするゲーム画面　→　興味を持ってもらえる<br>
+            ・操作方法、ゲーム画面を分かりやすく　→　子供から大人まで楽しめる　</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の課題</p>
+            <p class="article">・魚の3Dモデルのリアルさの追求<br>
+            ・センサの数を増やし、より正確に魚をゲットできるように<br>
+            ・コントローラーなどの設置<br>
+            ・複数人での同時プレーに対応<br>
+            </p>
+        </div>
+    </div>
+    
+    <div class="contents">
+                  <div class="contents-title">
+                      <p>資料</p>
+                  </div>
+               <div class="document">
+                  <p class="explanation">展示や発表で使用した資料はこちらからDLしてみることができます。</p>
+                  <div class="download">
+                   <div class="download-samune">
+                   <a href="images/document/kingyosukui_document.pdf" download="kingyosukui_document.pdf"><img src ="images/kingyosukui_image3.png" width="50%"></a><p>金魚すくいin高専祭</p>
+                   </div>
+                   </div>
+               </div>
+           </div>
+    
+</body>
+
+<footer>
+    <div class="wrapper">
+            <p><small>2022岐阜高専高専祭</small></p>
+        </div>
+</footer>
+    

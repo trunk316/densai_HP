@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>電祭</title>
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <meta name="description" content="2022岐阜工業高等専門学校高専祭専門店電気情報工学科">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <link href="https://fonts.googleapis.com/css?family=Philosopher" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+  <div class="wrap">
+   <div id="broad_jump" class="big-big">
+        <header class="page-header wrapper">
+            <h1><img class="site-title" src="images/electric_engineering_title.png" alt="電気情報工学科" width="30%"></h1>
+            <nav>
+               <ul class="main-nav">
+                    <li><a href="index.html#home">HOME</a></li>
+                    <li class="dropdown"><a href="index.html#about">ABOUT</a>
+                        <ul class="dropdown_lists">
+                            <li class="dropdown_list"><a href="AGV.html">自動倉庫「VAL」</a></li>
+                            <li class="dropdown_list"><a href="talking_AI.html">お話AIロボット</a></li>
+                            <li class="dropdown_list"><a href="shooting_garallery.html">射的</a></li>
+                            <li class="dropdown_list"><a href="goldfish_scooping.html">金魚すくい</a></li>
+                            <li class="dropdown_list"><a href="broad_jump.html">はばとびくん</a></li>
+                        </ul></li>
+                    <li><a href="index.html#access">ACCESS</a></li>
+                    <li><a href="index.html#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="page-title wrapper">
+            <img src="images/habatobi_title.png" alt="走れ!はば跳びくん" width="70%">
+        </div>
+    </div>
+    
+    <div class="summary">
+        <p class="summary-title">作品の概要</p>
+        <p>
+        　「走る」「跳ぶ」という2つの操作で記録を競うゲームです。<br>早く走り、タイミングよく飛ぶことでハイスコアを目指しましょう！<br>
+　作品には、超音波距離センサを使用しています。このセンサで足の有無を判定し、歩数やジャンプのタイミングを判定します。また、歩数とジャンプのタイミングから飛距離をArduinoで計算し、Unityで画面上に表示しています。
+</p>
+    </div>
+    
+    <div class="discription">
+        <div class="container">
+             <div class="contents">
+                  <div class="contents-title">
+                      <p>ゲームの説明</p>
+                  </div>
+               <div class="Rdetail">
+                  <img src="images/habatobi_image2.jpg" width="50%">
+                   <p>
+                   このゲームは、足踏みの数と踏切りのタイミングで距離を競うゲームにです。<br>まず、画面上にGO！という文字が出たら足踏みを始めてください。<br>このとき、足元に注意しながら高く足を動かすとより多くカウントされます。<br>次に、Readyという文字が出たら、センサーの前に両足をそろえてください。<br>JUMP！という文字が出たら、赤い部分を狙ってジャンプしてください。</p>
+               </div>
+           </div>
+           <div class="contents">
+                  <div class="contents-title">
+                      <p>動作原理</p>
+                  </div>
+               <div class="Ldetail">
+                  <img src="images/habatobi_image4.jpeg" width="50%">
+                   <p>
+                  足踏みと踏みきりのタイミングは、足元の超音波センサが、足があるかどうかを判定しています。<br>足がないときは、中央の仕切りで超音波が反射しますが、足があるときは足で超音波が反射するため、その距離の違いから足の有無を判定することができます。<br>ここで検知した足踏みと踏切の回数を基に、Arduinoで飛距離を計算し、Unityで画面上に表示しています。</p>
+                   
+               </div>
+           </div>
+           <div class="contents">
+                  <div class="contents-title">
+                      <p>Q&A</p>
+                  </div>
+                  <div class="Litem">
+                     <div class="question">
+                          <p class="Q">Q.Arduinoとは？</p>
+                          <p class="A">A.主に電子工作に用いられる、マイコンと呼ばれる電子機器です。このゲームでは、超音波センサーから読み取った足踏みの回数と距離から、飛距離を計算するために使用しています。</p>
+                      </div>
+                      <img src="images/Arduino_Uno.jpeg" alt="アルディーノウノ">
+                  </div>
+                  <div class="Ritem">
+                     <div class="question">
+                          <p class="Q">Q.Unityとは？</p>
+                          <p class="A">A.2Dや3Dのゲームを作成するために使われる、ゲーム開発プラットフォームです。このゲームでは、アニメーションを制御することや、足踏みの回数や飛距離を画面上に表示することに使用しています。</p>
+                      </div>
+                      <img src="images/Unity_Eyecatch.jpeg" alt="unity">
+                  </div>
+                  <div class="Litem">
+                     <div class="question">
+                          <p class="Q">Q.飛距離はどのような式で計算されている？</p>
+                          <p class="A">A.物理で学習する物体の放物線運動の公式を100倍した式になっています。物体は45°に近ければ近いほど遠くまで飛ぶため、このゲームでも45°に近い赤色の部分で跳躍すると、飛距離が長くなります。</p>
+                      </div>
+                      <img src="images/habatobi_image3.jpg"  alt="ゲーム
+                      画面"　width="30%">
+                  </div>
+           </div>
+        </div>
+        </div>
+    </div>
+    
+    
+    <div id="work-report">
+        <div class="right-article">
+            <p class="sub-title">作品の目的</p>
+            <p class="article">マイコンとセンサを使用してシンプルで楽しいゲームを作る。</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の成果</p>
+            <p class="article">操作や回路など、非常にシンプルで楽しい作品になっています。また、記録が出るため、競技性のある「ゲーム」になっています。</p>
+        </div>
+        <div class="right-article">
+            <p class="sub-title">作品の工夫点</p>
+            <p class="article">E科専門展のテーマ「電祭」にちなんだ外装やゲーム画面を製作しました。祭りの一部として楽しんでください！<br>
+　オープンキャンパスの際は、ゲーム画面と装置とでずれが大きく、難易度が高かったため、ずれが少なくなるよう調節を行いました。
+</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の課題</p>
+            <p class="article">ゲームとしての機能が少ないため、ランキング集計やタイトル画面など、機能を増やす余地があると思います。</p>
+        </div>
+    </div>
+       
+       <div class="contents">
+                  <div class="contents-title">
+                      <p>資料</p>
+                  </div>
+               <div class="document">
+                  <p class="explanation">展示や発表で使用した資料はこちらからDLしてみることができます。</p>
+                  <div class="download">
+                  <div class="download-samune">
+                   <a href="images/document/habatobikun%20_opencanvas.pdf" download="habatobikun%20_opencanvas.pdf"><img src ="images/habatobi_document1.png" width="50%"></a><p>走れ!はばとびくんinオープンキャンパス</p>
+                   </div>
+                   <div class="download-samune">
+                   <a href="images/document/habatobikun_kousensai.pdf" download="habatobikun%20_opencanvas.pdf"><img src ="images/habatobi_document2.png" width="50%"></a><p>走れ!はばとびくんin高専祭</p>
+                   </div>
+                   </div>
+               </div>
+           </div>
+        
+    
+</body>
+
+<footer>
+    <div class="wrapper">
+            <p><small>2022岐阜高専高専祭</small></p>
+        </div>
+</footer>
+    

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>電祭</title>
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <meta name="description" content="2022岐阜工業高等専門学校高専祭専門店電気情報工学科">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <link href="https://fonts.googleapis.com/css?family=Philosopher" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+   <div id="agv" class="big-big">
+        <header class="page-header wrapper">
+            <h1><img class="site-title" src="images/electric_engineering_title.png" alt="電気情報工学科" width="30%"></h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html#home">HOME</a></li>
+                    <li class="dropdown"><a href="index.html#about">ABOUT</a>
+                    <ul class="dropdown_lists">
+                            <li class="dropdown_list"><a href="AGV.html">自動倉庫「VAL」</a></li>
+                            <li class="dropdown_list"><a href="talking_AI.html">お話AIロボット</a></li>
+                            <li class="dropdown_list"><a href="shooting_garallery.html">射的</a></li>
+                            <li class="dropdown_list"><a href="goldfish_scooping.html">金魚すくい</a></li>
+                            <li class="dropdown_list"><a href="broad_jump.html">はばとびくん</a></li>
+                        </ul></li>
+                    <li><a href="index.html#access">ACCESS</a></li>
+                    <li><a href="index.html#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="page-title wrapper">
+            <img src="images/jidousoukoval_title.png" alt="自動倉庫「VAL」" width="50%">
+        </div>
+    </div>
+    
+    <div class="summary">
+        <p class="summary-title">作品の概要</p>
+        <p>ベルトコンベアから運ばれてきた商品を無人搬送車(AGV)にのせ、カメラでバーコードとQRコードを認識することで、AIが商品とルートを決定し目的地まで運びます。<br>まだ、乗せるだけで仕分けする現代社会に流通していない最先端のAGVです。<br><br>
+        ※下の画像をクリックすることで、より詳しい動画をみることができます。</p>
+        <div class="matehan">
+        <a href="https://youtu.be/qZJu0hePVRo"><img src="images/matehan1.png">物流とは？</a>
+        <a href="https://youtu.be/9bYk5eD1fVM"><img src="images/matehan2.png">作品概要</a>
+        </div>
+    </div>
+    
+    <div class="discription">
+        <div class="container">
+             <div class="contents">
+                  <div class="contents-title">
+                      <p>動作原理</p>
+                  </div>
+               <div class="Rdetail">
+                  <a href="https://youtu.be/YfslpFSYk4o"><img src="images/jidousoukoval_image3.png"></a>
+                   <p><strong>その1.画像認識</strong><br>
+                   openCVというpythonのライブラリを使用し、ラズパイのカメラでバーコードを読み、登録してある商品番号と結果を照らし合わせることで、商品の仕分けを行い、ルートを決定します。<br>
+                   また、コースにおかれたQRコードをwebカメラでよむことで右、左、分岐等の指令をAGVに送っています。<br><br>
+                   ※画像をクリックすると、詳しい説明動画を見ることができます。</p>
+               </div>
+               <div class="Ldetail">
+                  <img src="images/jidousoukoval_image5.jpeg" width="50%">
+                   <p><strong>その2.オートコンベア</strong><br>
+                   赤外線センサでAGVがコンベア前にきているか把握し、コンベア前にきた時、自動でコンベアが一定時間動き、AGVに商品をのせます。<br>このようにすることで、より人間の労働力を減らすことができます。
+                   </p>
+                   
+               </div>
+               <div class="Rdetail">
+                  <a href="https://youtu.be/tCumIydeaes"><img src="images/jidousoukoval_image4.png"></a>
+                   <p><strong>その3.AI在庫管理システム</strong><br>
+                  「AI」とは、人が実現する様々な知覚や知性を人工的に再現するものです。<br>
+                  そのなかでもこの作品では、「物体検出」というAIが見ている動画や画像が何かを検出する技術を利用しています。具体的には、物体に対して、とある要素が含まれるかYesかNoの質問を繰り返すことで、その物体が何であるかを判断しています。<br>
+                  今回は大量のお菓子の画像を使ってAIに学習させることで、カメラに映ったお菓子が何であるか判断しています。<br><br>
+                  ※画像をクリックすると、詳しい説明動画を見ることができます。
+                  </p>
+                   
+               </div>
+           </div>
+           
+        </div>
+    </div>
+    
+    <div id="work-report">
+        <div class="right-article">
+            <p class="sub-title">作品の目的</p>
+            <p class="article">技術を集め、技術を広めたい。そして物流を通じて技術の面白さをみんなに知ってもらいたい。</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の成果</p>
+            <p class="article">画像認識型AGV、オートコンベア、自在AI在庫管理システムの3種類のマテハンマシンを組み合わせることで、極限まで人間の労働力が必要ない自動倉庫をつくることができた。</p>
+        </div>
+        <div class="right-article">
+            <p class="sub-title">作品の工夫点</p>
+            <p class="article">ただ真っ直ぐ進むだけではなく、QRコードがある位置に修正するようにしています。また、いざというときには、xboxコントローラーで手動操作できるようにしています。</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の課題</p>
+            <p class="article">・バーコードが認識しない、地面の質によってはまっすぐ進まないなどまだまだ安全自動とは言いきれない<br>・もっとハードウェアを頑丈なものにして、社会に出ている製品により近づける必要がある。<br>・AIの学習回数を増やして、もっとAIの精度を高め</p>
+        </div>
+    </div>
+        
+    <div class="contents">
+                  <div class="contents-title">
+                      <p>資料</p>
+                  </div>
+               <div class="document">
+                  <p class="explanation">展示や発表で使用した資料はこちらからDLしてみることができます。</p>
+                  <div class="download">
+                  <div class="download-samune">
+                   <a href="images/document/jidousouko_document1.pdf" download="jidousouko_document1.pdf"><img src ="images/matehan2.png"></a><p>自動倉庫「VAL」作品概要</p>
+                   </div>
+                   <div class="download-samune">
+                   <a href="images/document/jidousouko_document2.pdf" download="jidousouko_document2.pdf"><img src ="images/jidousoukoval_image3.png"></a><p>画像処理</p>
+                   </div>
+                   <div class="download-samune">
+                   <a href="images/document/jidousouko_document3.pdf" download="jidousouko_document3.pdf"><img src ="images/jidousoukoval_image4.png"></a><p>AI管理システム</p>
+                   </div>
+                   </div>
+               </div>
+           </div>
+</body>
+
+<footer>
+    <div class="wrapper">
+            <p><small>2022岐阜高専高専祭</small></p>
+        </div>
+</footer>
+    

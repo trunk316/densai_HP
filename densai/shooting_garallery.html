@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>電祭</title>
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <meta name="description" content="2022岐阜工業高等専門学校高専祭専門店電気情報工学科">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <link href="https://fonts.googleapis.com/css?family=Philosopher" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+  <div class="wrap">
+   <div id="shooting_garallery" class="big-big">
+        <header class="page-header wrapper">
+            <h1><img class="site-title" src="images/electric_engineering_title.png" alt="電気情報工学科" width="30%"></h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html#home">HOME</a></li>
+                    <li class="dropdown"><a href="index.html#about">ABOUT</a>
+                        <ul class="dropdown_lists">
+                            <li class="dropdown_list"><a href="AGV.html">自動倉庫「VAL」</a></li>
+                            <li class="dropdown_list"><a href="talking_AI.html">お話AIロボット</a></li>
+                            <li class="dropdown_list"><a href="shooting_garallery.html">射的</a></li>
+                            <li class="dropdown_list"><a href="goldfish_scooping.html">金魚すくい</a></li>
+                            <li class="dropdown_list"><a href="broad_jump.html">はばとびくん</a></li>
+                        </ul></li>
+                    <li><a href="index.html#access">ACCESS</a></li>
+                    <li><a href="index.html#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="page-title wrapper">
+            <img src="images/syateki_title.png" alt="射的" width="65%">
+        </div>
+    </div>
+    
+    <div class="summary">
+        <p class="summary-title">作品の概要</p>
+        <p>
+        光センサーを的にして、レーザーを当てることで本物の射的のような体験をすることができるゲーム。<br>そして時間内に次々現れる景品を撃ち落とした数でスコアを競う。</p>
+    </div>
+    
+    <div class="discription">
+        <div class="container">
+             <div class="contents">
+                  <div class="contents-title">
+                      <p>ゲームの説明</p>
+                  </div>
+               <div class="Rdetail">
+                  <img src="images/syateki_image2.png" width="50%">
+                   <p>①レーザーポインタを持ってゲームがスタートするのを待つ!<br>
+                        ②ゲームが始まったら、落としたい景品に近い的を狙ってレーザーを当てる!<br>
+                        ③時間内でどれだけ景品を撃ち落とせるかでスコアを競おう!
+                   </p>
+               </div>
+           </div>
+           <div class="contents">
+                  <div class="contents-title">
+                      <p>動作原理</p>
+                  </div>
+               <div class="Ldetail">
+                  <img src="images/syateki_image3.jpeg" width="45%">
+                   <p>(1)景品の中央に取り付けられた光センサーで明るさを読みとる。<br>
+                        (2)一定の明るさになったとき、Unityで銃弾を目標の景品に向けて発射させる。<br>
+                        (3)銃弾と景品が衝突した際、Unityの物理演算を用いて景品を落とすように動かす。<br>
+                        (4)景品が落ちたらスコアを加算し、その場所に新たな景品を作る。<br>
+                        (5)これらの操作を時間内に繰り返す。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="work-report">
+        <div class="right-article">
+            <p class="sub-title">作品の目的</p>
+            <p class="article">センサーとゲームエンジン(Unity)を用いて、簡単で楽しめる射的ゲームを実現すること。</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の成果</p>
+            <p class="article">
+            わかりやすく簡単な操作やルールで気軽に楽しめるようなゲームコンセプトにしたこと。
+            </p>
+        </div>
+        <div class="right-article">
+            <p class="sub-title">作品の工夫点</p>
+            <p class="article"><br>
+            実際の射的を忠実に再現しながら、ゲームならではの爽快感が味わえるような演出や動作を取り入れたこと。<br>（例：銃弾の威力を強いため景品が動きやい、銃弾がマシンガンのように連続で発射される、など）</p>
+        </div>
+        <div class="left-article">
+            <p class="sub-title">作品の課題</p>
+            <p class="article">光センサーによる読み取りでは、的を動かしたりどんな場合でもデータを読みとることが難しいことが分かった。<br>そのため、ほかのセンサーを併用したり環境に対応できるプログラムが必要と感じた。</p>
+        </div>
+    </div>
+      
+       <div class="contents">
+                  <div class="contents-title">
+                      <p>資料</p>
+                  </div>
+               <div class="document">
+                  <p class="explanation">展示や発表で使用した資料はこちらからDLしてみることができます。</p>
+                  <div class="download">
+                  <div class="download-samune">
+                   <a href="images/document/color_shooting_document.pdf" download="color_shooting_document.pdf"><img src ="images/syateki_image.4png.png" width="50%"></a><p>カラーシューティングinオープンキャンパス</p>
+                   </div>
+                   <div class="download-samune">
+                   <a href="images/document/syateki_document.pdf" download="syateki_document.pdf"><img src ="images/syateki_image5.png" width="50%"></a><p>射的in高専祭</p>
+                   </div>
+                   </div>
+               </div>
+           </div>
+        
+    </div> 
+</body>
+
+<footer>
+    <div class="wrapper">
+            <p><small>2022岐阜高専高専祭</small></p>
+        </div>
+</footer>
+    
